@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Learning Academy — Gold Seal–accredited preschool and child care in Tampa for 30 years</title>
+<meta name="description" content="Gold Seal–accredited preschool and child care in Tampa for 30 years in Tampa, FL. Call +1 (813) 882-3382 to learn more.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">Creative Learning Academy</a>
+    <nav class="site">
+      <a href="/#services">Services</a>
+      <a href="/#contact">Contact</a>
+      <a class="cta" href="tel:+18138823382">Call +1 (813) 882-3382</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Gold Seal–accredited preschool and child care in Tampa for 30 years</h1>
+    <p class="lead">Creative Learning Academy provides structured, caring childcare for families in Tampa, FL.</p>
+    <p class="meta">📍 5557 W Waters Ave, Suite 700, Tampa, FL 33634 &nbsp;·&nbsp; 📞 <a href="tel:+18138823382">+1 (813) 882-3382</a> &nbsp;·&nbsp; ✉️ <a href="mailto:welcome@creative-learning-tampa.daycarebrand.com">welcome@creative-learning-tampa.daycarebrand.com</a></p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <h2>What we offer</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Toddlers</h3>
+        <p>Caring, experienced teachers who have been with our school for years, plus home-cooked meals made in our own kitchen.</p>
+      </div>
+      <div class="card">
+        <h3>Preschool</h3>
+        <p>Developmentally appropriate learning that builds early academic, social and self-help skills.</p>
+      </div>
+      <div class="card">
+        <h3>Florida VPK</h3>
+        <p>Voluntary Prekindergarten for four- and five-year-olds, getting children ready for kindergarten.</p>
+      </div>
+      <div class="card">
+        <h3>School Age Before & After Care</h3>
+        <p>Homework help and planned activities in two age groups, 5–7 and 8–11.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <div class="contact-grid">
+      <div>
+        <p>Have a question or want to schedule a visit? Reach out any time — we typically respond within 24 hours.</p>
+        <p><strong>Phone:</strong> <a href="tel:+18138823382">+1 (813) 882-3382</a><br>
+           <strong>Email:</strong> <a href="mailto:welcome@creative-learning-tampa.daycarebrand.com">welcome@creative-learning-tampa.daycarebrand.com</a><br>
+           <strong>Address:</strong> 5557 W Waters Ave, Suite 700, Tampa, FL 33634</p>
+      </div>
+      <form class="optin" id="optin-form">
+        <h3 style="margin-top:0;">Request Information</h3>
+        <p>Reach out to Creative Learning Academy to learn more about our childcare services and the day-to-day approach we use for children in Tampa.</p>
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" required>
+        <label for="phone">Mobile Phone Number (Optional)</label>
+        <input type="tel" id="phone" name="phone">
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="optin-care" name="optin_care">
+          <label for="optin-care" style="font-weight:400;margin:0;">I consent to receive <strong>non-marketing messages about general inquiry follow-ups, information requests, service-related updates</strong> from <strong>Child Care Centers, Inc. dba Creative Learning Academy</strong>. Message frequency varies, up to 4 messages per month. Message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.</label>
+        </div>
+        <div class="checkbox-row">
+          <input type="checkbox" id="optin-promo" name="optin_promo">
+          <label for="optin-promo" style="font-weight:400;margin:0;">I consent to receive <strong>promotional notifications about daycare updates, early learning activity ideas, seasonal childcare information</strong> from <strong>Child Care Centers, Inc. dba Creative Learning Academy</strong> at the phone number provided. Message frequency varies, up to 4 messages per month. Message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.</label>
+        </div>
+        <p style="font-size:0.85em;margin:8px 0;"><a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms of Service</a></p>
+
+        <button class="cta" type="submit" style="border:none;cursor:pointer;width:100%;margin-top:8px;">Submit</button>
+      </form>
+      <div class="optin" id="thank-you" style="display:none;">
+        <p style="margin:0;"><strong>Thanks — we've got your request.</strong><br>We'll reach out within 24 hours by phone or text.</p>
+      </div>
+      <script>
+        (function () {
+          var GHL_WEBHOOK_URL = "";
+          var form = document.getElementById('optin-form');
+          var thankYou = document.getElementById('thank-you');
+          form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var payload = {
+              name: form.name.value,
+              phone: form.phone.value,
+              email: form.email.value,
+              optin_care: form.optin_care.checked,
+              optin_promo: form.optin_promo.checked,
+              timestamp: new Date().toISOString()
+            };
+            var finish = function () {
+              form.style.display = 'none';
+              thankYou.style.display = 'block';
+            };
+            if (GHL_WEBHOOK_URL) {
+              fetch(GHL_WEBHOOK_URL, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              }).then(finish).catch(finish);
+            } else {
+              console.warn('No CRM webhook configured for this site yet — submission was not sent anywhere.');
+              finish();
+            }
+          });
+        })();
+      </script>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <a href="/sms">SMS Program</a>
+    <a href="/terms">Terms of Service</a>
+    <a href="/privacy">Privacy Policy</a>
+    <p>&copy; 2026 Child Care Centers, Inc. dba Creative Learning Academy. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
