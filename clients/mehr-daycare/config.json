@@ -1,0 +1,28 @@
+{
+  "business_name": "Mehr Daycare",
+  "tagline": "Trusted daycare and childcare in North Vancouver",
+  "city": "North Vancouver, BC",
+  "phone_display": "+1 (604) 355-6790",
+  "phone_href": "+16043556790",
+  "email": "welcome@mehrdaycare.nebulabrandgroup.com",
+  "address": "345 26th St W, North Vancouver, BC V7N 2G7",
+  "domain": "mehrdaycare.daycaremedia.com",
+  "accent_color": "#2f7a5c",
+  "accent_color_dark": "#1f5e44",
+  "effective_date": "October 12, 2025",
+  "sms_frequency": "is up to 4 messages per month",
+  "services": [
+    {
+      "name": "Full-Day Childcare",
+      "desc": "Daily supervision and care in a safe, nurturing environment for young children."
+    },
+    {
+      "name": "Early Learning Activities",
+      "desc": "Guided play and basic learning routines that build foundational skills."
+    },
+    {
+      "name": "Safe, Supervised Environment",
+      "desc": "A secure, child-focused space with structured, routine-based care."
+    }
+  ]
+}

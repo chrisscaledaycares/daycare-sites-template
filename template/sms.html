@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMS Program — {{BUSINESS_NAME}}</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">{{BUSINESS_NAME}}</a>
+    <nav class="site">
+      <a href="/">Home</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap legal">
+  <h1>SMS Program</h1>
+  <p class="effective">Last updated {{EFFECTIVE_DATE_DISPLAY}}</p>
+
+  <p>{{BUSINESS_NAME}} may send SMS messages to customers who provide their mobile number and consent, for purposes including appointment confirmations and reminders, inquiry follow-ups, information requests, service updates, and — where separately opted in — promotional updates and seasonal information.</p>
+
+  <h2>Message frequency</h2>
+  <p>Message frequency {{SMS_FREQUENCY}}.</p>
+
+  <h2>Message and data rates</h2>
+  <p>Message and data rates may apply.</p>
+
+  <h2>Opt-out</h2>
+  <p>Reply <strong>STOP</strong> at any time to cancel. You will receive one final confirmation message. You may be re-enrolled by opting in again.</p>
+
+  <h2>Help</h2>
+  <p>Reply <strong>HELP</strong> for assistance, or contact us at <a href="mailto:{{EMAIL}}">{{EMAIL}}</a> or <a href="tel:{{PHONE_HREF}}">{{PHONE_DISPLAY}}</a>.</p>
+
+  <h2>Carriers</h2>
+  <p>Supported carriers include major U.S. and Canadian carriers and most regional carriers. Carriers are not liable for delayed or undelivered messages.</p>
+
+  <h2>Business information</h2>
+  <p>{{BUSINESS_NAME}}<br>{{ADDRESS}}</p>
+
+  <p>See our <a href="/terms">Terms of Service</a> and <a href="/privacy">Privacy Policy</a> for more information.</p>
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <a href="/sms">SMS Program</a>
+    <a href="/terms">Terms of Service</a>
+    <a href="/privacy">Privacy Policy</a>
+    <p>&copy; {{YEAR}} {{BUSINESS_NAME}}. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

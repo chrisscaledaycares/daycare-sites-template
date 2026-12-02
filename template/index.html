@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{BUSINESS_NAME}} — {{TAGLINE}}</title>
+<meta name="description" content="{{TAGLINE}} in {{CITY}}. Call {{PHONE_DISPLAY}} to learn more.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">{{BUSINESS_NAME}}</a>
+    <nav class="site">
+      <a href="/#services">Services</a>
+      <a href="/#contact">Contact</a>
+      <a class="cta" href="tel:{{PHONE_HREF}}">Call {{PHONE_DISPLAY}}</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>{{TAGLINE}}</h1>
+    <p class="lead">{{BUSINESS_NAME}} provides structured, caring childcare for families in {{CITY}}.</p>
+    <p class="meta">📍 {{ADDRESS}} &nbsp;·&nbsp; 📞 <a href="tel:{{PHONE_HREF}}">{{PHONE_DISPLAY}}</a> &nbsp;·&nbsp; ✉️ <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <h2>What we offer</h2>
+    <div class="grid">
+{{SERVICES_HTML}}
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <div class="contact-grid">
+      <div>
+        <p>Have a question or want to schedule a visit? Reach out any time — we typically respond within 24 hours.</p>
+        <p><strong>Phone:</strong> <a href="tel:{{PHONE_HREF}}">{{PHONE_DISPLAY}}</a><br>
+           <strong>Email:</strong> <a href="mailto:{{EMAIL}}">{{EMAIL}}</a><br>
+           <strong>Address:</strong> {{ADDRESS}}</p>
+      </div>
+      <form class="optin" onsubmit="event.preventDefault(); alert('Thanks! We will reach out within 24 hours.');">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="phone">Mobile number</label>
+        <input type="tel" id="phone" name="phone" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="optin-care" name="optin_care">
+          <label for="optin-care" style="font-weight:400;margin:0;">I agree to receive non-marketing SMS messages (inquiry follow-ups, information requests, service updates) from {{BUSINESS_NAME}} at the number provided. {{SMS_FREQUENCY}}. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. <a href="/terms">Terms</a> &amp; <a href="/privacy">Privacy</a>.</label>
+        </div>
+        <div class="checkbox-row">
+          <input type="checkbox" id="optin-promo" name="optin_promo">
+          <label for="optin-promo" style="font-weight:400;margin:0;">I agree to receive promotional SMS messages (updates, activity ideas, seasonal information) from {{BUSINESS_NAME}} at the number provided. {{SMS_FREQUENCY}}. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. <a href="/terms">Terms</a> &amp; <a href="/privacy">Privacy</a>.</label>
+        </div>
+
+        <button class="cta" type="submit" style="border:none;cursor:pointer;width:100%;margin-top:8px;">Request info</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <a href="/sms">SMS Program</a>
+    <a href="/terms">Terms of Service</a>
+    <a href="/privacy">Privacy Policy</a>
+    <p>&copy; {{YEAR}} {{BUSINESS_NAME}}. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
