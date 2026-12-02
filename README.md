@@ -48,6 +48,7 @@ then `python3 build.py --all` and re-run the check for every client.
 | --- | --- |
 | `business_name` | `"Mehr Daycare"` |
 | `legal_name` (optional) | `"Childcare Solutions, LLC"` — if it differs from `business_name`, consent text and legal pages render "<legal_name> dba <business_name>" |
+| EIN | NOT in config.json (this repo is public). Put `{"ein": "XX-XXXXXXX"}` in `clients/<slug>/private.json`, which is gitignored; `a2p_kit.py` prints it in the kit. |
 | `tagline` | `"Trusted daycare and childcare in North Vancouver"` |
 | `city` | `"North Vancouver, BC"` |
 | `phone_display` | `"+1 (604) 355-6790"` |

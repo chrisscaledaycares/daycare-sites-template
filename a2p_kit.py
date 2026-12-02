@@ -163,8 +163,12 @@ def main():
     print(f"✓ Locked wording check passed for {slug}\n")
 
     url = v["SITE_URL"]
+    # EIN lives in clients/<slug>/private.json (gitignored: this repo is public). Never commit it.
+    priv_path = ROOT / "clients" / slug / "private.json"
+    ein = (json.loads(priv_path.read_text()).get("ein") or "").strip() if priv_path.exists() else ""
     print(f"""=== A2P 10DLC KIT: {v['BUSINESS_NAME']} ===
 Legal business name: {cfg.get('legal_name') or '(not set: ASK before brand registration)'}
+EIN: {ein or '(not set: ASK before brand registration)'}
 Opt-In Type: Web Form
 Use Case Categories: BOTH Marketing and Customer Support
 Website / Opt-In Workflow URL: {url}
@@ -196,6 +200,8 @@ Business email: {cfg['email']}
         print("⚠ ghl_webhook_url is empty: the form sends nothing and no confirmation SMS goes out, so Step 4 is not yet true.")
     if not cfg.get("legal_name"):
         print("⚠ legal_name not set: confirm the IRS legal name for the EIN before brand registration.")
+    if not ein:
+        print("⚠ EIN not set: put {\"ein\": \"XX-XXXXXXX\"} in clients/<slug>/private.json (gitignored) before brand registration.")
 
 
 if __name__ == "__main__":
