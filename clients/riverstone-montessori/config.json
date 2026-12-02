@@ -1,0 +1,34 @@
+{
+  "business_name": "Riverstone Montessori Academy",
+  "tagline": "Individualized Montessori education in Marietta, GA",
+  "city": "Marietta, GA",
+  "phone_display": "+1 (770) 422-9194",
+  "phone_href": "+17704229194",
+  "email": "welcome@riverstone-montessori.daycarebrand.com",
+  "address": "455 Casteel Rd, Marietta, GA 30064",
+  "domain": "riverstone-montessori.daycarebrand.com",
+  "accent_color": "#2f7a5c",
+  "accent_color_dark": "#1f5e44",
+  "effective_date": "December 2, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the State of Georgia, USA",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Preschool",
+      "desc": "A private Montessori preschool for children starting at age 3, with hands-on learning and practical life skills."
+    },
+    {
+      "name": "Elementary",
+      "desc": "Individualized, hands-on academics that let each child move at their own pace."
+    },
+    {
+      "name": "Middle School",
+      "desc": "The same individualized Montessori program, carried through the middle school years."
+    },
+    {
+      "name": "Adolescent Program",
+      "desc": "Leadership, fine arts, social service and environmental advocacy for older students."
+    }
+  ]
+}
