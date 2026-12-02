@@ -4,13 +4,15 @@
   "city": "North Vancouver, BC",
   "phone_display": "+1 (604) 355-6790",
   "phone_href": "+16043556790",
-  "email": "welcome@mehrdaycare.nebulabrandgroup.com",
+  "email": "welcome@mehr-daycare.daycarebrand.com",
   "address": "345 26th St W, North Vancouver, BC V7N 2G7",
-  "domain": "mehrdaycare.daycaremedia.com",
+  "domain": "mehr-daycare.daycarebrand.com",
   "accent_color": "#2f7a5c",
   "accent_color_dark": "#1f5e44",
   "effective_date": "October 12, 2025",
-  "sms_frequency": "is up to 4 messages per month",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the Province of British Columbia, Canada",
+  "ghl_webhook_url": "",
   "services": [
     {
       "name": "Full-Day Childcare",

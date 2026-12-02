@@ -63,6 +63,8 @@ def build_client(name):
         "{{EFFECTIVE_DATE_DISPLAY}}": cfg.get("effective_date", str(date.today())),
         "{{YEAR}}": str(date.today().year),
         "{{SERVICES_HTML}}": render_services_html(cfg.get("services", [])),
+        "{{GHL_WEBHOOK_URL}}": cfg.get("ghl_webhook_url", ""),
+        "{{GOVERNING_LAW}}": cfg.get("governing_law", f"the jurisdiction in which {cfg['business_name']} operates"),
     }
 
     dist = client_dir / "dist"

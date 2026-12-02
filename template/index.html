@@ -46,7 +46,7 @@
            <strong>Email:</strong> <a href="mailto:{{EMAIL}}">{{EMAIL}}</a><br>
            <strong>Address:</strong> {{ADDRESS}}</p>
       </div>
-      <form class="optin" onsubmit="event.preventDefault(); alert('Thanks! We will reach out within 24 hours.');">
+      <form class="optin" id="optin-form">
         <label for="name">Name</label>
         <input type="text" id="name" name="name" required>
         <label for="phone">Mobile number</label>
@@ -56,15 +56,51 @@
 
         <div class="checkbox-row">
           <input type="checkbox" id="optin-care" name="optin_care">
-          <label for="optin-care" style="font-weight:400;margin:0;">I agree to receive non-marketing SMS messages (inquiry follow-ups, information requests, service updates) from {{BUSINESS_NAME}} at the number provided. {{SMS_FREQUENCY}}. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. <a href="/terms">Terms</a> &amp; <a href="/privacy">Privacy</a>.</label>
+          <label for="optin-care" style="font-weight:400;margin:0;">I agree to receive non-marketing text messages (inquiry follow-ups, information requests, service updates) from {{BUSINESS_NAME}} at the number provided. Message frequency: {{SMS_FREQUENCY}}. Message and data rates may apply. Text HELP for assistance, reply STOP to opt out. <a href="/terms">Terms</a> &amp; <a href="/privacy">Privacy</a></label>
         </div>
         <div class="checkbox-row">
           <input type="checkbox" id="optin-promo" name="optin_promo">
-          <label for="optin-promo" style="font-weight:400;margin:0;">I agree to receive promotional SMS messages (updates, activity ideas, seasonal information) from {{BUSINESS_NAME}} at the number provided. {{SMS_FREQUENCY}}. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. <a href="/terms">Terms</a> &amp; <a href="/privacy">Privacy</a>.</label>
+          <label for="optin-promo" style="font-weight:400;margin:0;">I agree to receive promotional text messages (special offers, activity ideas, seasonal information) from {{BUSINESS_NAME}} at the number provided. Message frequency: {{SMS_FREQUENCY}}. Message and data rates may apply. Text HELP for assistance, reply STOP to opt out. <a href="/terms">Terms</a> &amp; <a href="/privacy">Privacy</a></label>
         </div>
 
         <button class="cta" type="submit" style="border:none;cursor:pointer;width:100%;margin-top:8px;">Request info</button>
       </form>
+      <div class="optin" id="thank-you" style="display:none;">
+        <p style="margin:0;"><strong>Thanks — we've got your request.</strong><br>We'll reach out within 24 hours by phone or text.</p>
+      </div>
+      <script>
+        (function () {
+          var GHL_WEBHOOK_URL = "{{GHL_WEBHOOK_URL}}";
+          var form = document.getElementById('optin-form');
+          var thankYou = document.getElementById('thank-you');
+          form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var payload = {
+              name: form.name.value,
+              phone: form.phone.value,
+              email: form.email.value,
+              optin_care: form.optin_care.checked,
+              optin_promo: form.optin_promo.checked,
+              timestamp: new Date().toISOString()
+            };
+            var finish = function () {
+              form.style.display = 'none';
+              thankYou.style.display = 'block';
+            };
+            if (GHL_WEBHOOK_URL) {
+              fetch(GHL_WEBHOOK_URL, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              }).then(finish).catch(finish);
+            } else {
+              console.warn('No CRM webhook configured for this site yet — submission was not sent anywhere.');
+              finish();
+            }
+          });
+        })();
+      </script>
     </div>
   </div>
 </section>
