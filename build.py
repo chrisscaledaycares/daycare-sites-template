@@ -66,6 +66,7 @@ def build_client(name):
         "{{LEGAL_ENTITY}}": legal_entity(cfg),
         "{{TAGLINE}}": cfg["tagline"],
         "{{CITY}}": cfg["city"],
+        "{{CITY_SHORT}}": cfg.get("city_short") or cfg["city"].split(",")[0].strip(),
         "{{PHONE_DISPLAY}}": cfg["phone_display"],
         "{{PHONE_HREF}}": cfg["phone_href"],
         "{{EMAIL}}": cfg["email"],

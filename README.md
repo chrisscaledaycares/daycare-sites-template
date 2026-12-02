@@ -25,6 +25,23 @@ terms of service, and privacy policy) with A2P 10DLC-compliant SMS opt-in langua
    Cloudflare Pages / GitHub Pages at it. A `CNAME` file is generated
    automatically from `config.json`'s `domain` field.
 
+## A2P wording is LOCKED
+
+The opt-in form, use case description, sample messages, "how contacts opt in" text and
+opt-in message live in `a2p_kit.py` (and the matching form HTML in `template/index.html`).
+Only business name / legal entity, site URL, city and SMS frequency are substituted.
+
+After every build, run:
+
+```
+python3 a2p_kit.py <slug>
+```
+
+It fails (exit 1) if the built site's wording differs from the locked text by even one
+word, and otherwise prints the A2P registration text to copy. Never retype the kit by hand.
+Never change the wording for one client. Change it in `a2p_kit.py` + `template/` together,
+then `python3 build.py --all` and re-run the check for every client.
+
 ## Config fields
 
 | Field | Example |

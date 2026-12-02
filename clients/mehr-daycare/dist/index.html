@@ -58,23 +58,26 @@
            <strong>Address:</strong> 345 26th St W, North Vancouver, BC V7N 2G7</p>
       </div>
       <form class="optin" id="optin-form">
-        <label for="name">Name</label>
+        <h3 style="margin-top:0;">Request Information</h3>
+        <p>Reach out to Mehr Daycare to learn more about our childcare services and the day-to-day approach we use for children in North Vancouver.</p>
+        <label for="name">Full Name *</label>
         <input type="text" id="name" name="name" required>
-        <label for="phone">Mobile number</label>
-        <input type="tel" id="phone" name="phone" required>
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" required>
+        <label for="phone">Mobile Phone Number (Optional)</label>
+        <input type="tel" id="phone" name="phone">
 
         <div class="checkbox-row">
           <input type="checkbox" id="optin-care" name="optin_care">
-          <label for="optin-care" style="font-weight:400;margin:0;">I agree to receive non-marketing text messages (inquiry follow-ups, information requests, service updates) from Mehr Daycare at the number provided. Message frequency: up to 4 messages per month. Message and data rates may apply. Text HELP for assistance, reply STOP to opt out. <a href="/terms">Terms</a> &amp; <a href="/privacy">Privacy</a></label>
+          <label for="optin-care" style="font-weight:400;margin:0;">I consent to receive <strong>non-marketing messages about general inquiry follow-ups, information requests, service-related updates</strong> from <strong>Mehr Daycare</strong>. Message frequency varies, up to 4 messages per month. Message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.</label>
         </div>
         <div class="checkbox-row">
           <input type="checkbox" id="optin-promo" name="optin_promo">
-          <label for="optin-promo" style="font-weight:400;margin:0;">I agree to receive promotional text messages (special offers, activity ideas, seasonal information) from Mehr Daycare at the number provided. Message frequency: up to 4 messages per month. Message and data rates may apply. Text HELP for assistance, reply STOP to opt out. <a href="/terms">Terms</a> &amp; <a href="/privacy">Privacy</a></label>
+          <label for="optin-promo" style="font-weight:400;margin:0;">I consent to receive <strong>promotional notifications about daycare updates, early learning activity ideas, seasonal childcare information</strong> from <strong>Mehr Daycare</strong> at the phone number provided. Message frequency varies, up to 4 messages per month. Message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.</label>
         </div>
+        <p style="font-size:0.85em;margin:8px 0;"><a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms of Service</a></p>
 
-        <button class="cta" type="submit" style="border:none;cursor:pointer;width:100%;margin-top:8px;">Request info</button>
+        <button class="cta" type="submit" style="border:none;cursor:pointer;width:100%;margin-top:8px;">Submit</button>
       </form>
       <div class="optin" id="thank-you" style="display:none;">
         <p style="margin:0;"><strong>Thanks — we've got your request.</strong><br>We'll reach out within 24 hours by phone or text.</p>
