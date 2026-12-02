@@ -1,0 +1,34 @@
+{
+  "business_name": "American Child Preschool and Child Care",
+  "tagline": "Family-owned preschool and childcare in Greenwood, LA",
+  "city": "Greenwood, LA",
+  "phone_display": "+1 (318) 938-9990",
+  "phone_href": "+13189389990",
+  "email": "welcome@american-child-greenwood.daycarebrand.com",
+  "address": "7061 Greenwood Springridge Rd, Greenwood, LA 71033",
+  "domain": "american-child-greenwood.daycarebrand.com",
+  "accent_color": "#2f7a5c",
+  "accent_color_dark": "#1f5e44",
+  "effective_date": "December 2, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the State of Louisiana, USA",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Preschool & Kindergarten Readiness",
+      "desc": "The Abeka curriculum with a focus on early reading, so children start kindergarten ready to learn."
+    },
+    {
+      "name": "Infant & Toddler Care",
+      "desc": "Safe, nurturing daily care for our youngest children in a family-owned setting."
+    },
+    {
+      "name": "Before & After School Care",
+      "desc": "Supervised care for school-age children, including field trips for our after-schoolers."
+    },
+    {
+      "name": "School-Age Summer Program",
+      "desc": "A structured, fun summer program that keeps school-age children active and engaged."
+    }
+  ]
+}

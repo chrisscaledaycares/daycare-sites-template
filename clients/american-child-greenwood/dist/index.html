@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>American Child Preschool and Child Care — Family-owned preschool and childcare in Greenwood, LA</title>
+<meta name="description" content="Family-owned preschool and childcare in Greenwood, LA in Greenwood, LA. Call +1 (318) 938-9990 to learn more.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">American Child Preschool and Child Care</a>
+    <nav class="site">
+      <a href="/#services">Services</a>
+      <a href="/#contact">Contact</a>
+      <a class="cta" href="tel:+13189389990">Call +1 (318) 938-9990</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Family-owned preschool and childcare in Greenwood, LA</h1>
+    <p class="lead">American Child Preschool and Child Care provides structured, caring childcare for families in Greenwood, LA.</p>
+    <p class="meta">📍 7061 Greenwood Springridge Rd, Greenwood, LA 71033 &nbsp;·&nbsp; 📞 <a href="tel:+13189389990">+1 (318) 938-9990</a> &nbsp;·&nbsp; ✉️ <a href="mailto:welcome@american-child-greenwood.daycarebrand.com">welcome@american-child-greenwood.daycarebrand.com</a></p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <h2>What we offer</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Preschool & Kindergarten Readiness</h3>
+        <p>The Abeka curriculum with a focus on early reading, so children start kindergarten ready to learn.</p>
+      </div>
+      <div class="card">
+        <h3>Infant & Toddler Care</h3>
+        <p>Safe, nurturing daily care for our youngest children in a family-owned setting.</p>
+      </div>
+      <div class="card">
+        <h3>Before & After School Care</h3>
+        <p>Supervised care for school-age children, including field trips for our after-schoolers.</p>
+      </div>
+      <div class="card">
+        <h3>School-Age Summer Program</h3>
+        <p>A structured, fun summer program that keeps school-age children active and engaged.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <div class="contact-grid">
+      <div>
+        <p>Have a question or want to schedule a visit? Reach out any time — we typically respond within 24 hours.</p>
+        <p><strong>Phone:</strong> <a href="tel:+13189389990">+1 (318) 938-9990</a><br>
+           <strong>Email:</strong> <a href="mailto:welcome@american-child-greenwood.daycarebrand.com">welcome@american-child-greenwood.daycarebrand.com</a><br>
+           <strong>Address:</strong> 7061 Greenwood Springridge Rd, Greenwood, LA 71033</p>
+      </div>
+      <form class="optin" id="optin-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="phone">Mobile number</label>
+        <input type="tel" id="phone" name="phone" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="optin-care" name="optin_care">
+          <label for="optin-care" style="font-weight:400;margin:0;">I agree to receive non-marketing text messages (inquiry follow-ups, information requests, service updates) from American Child Preschool and Child Care at the number provided. Message frequency: up to 4 messages per month. Message and data rates may apply. Text HELP for assistance, reply STOP to opt out. <a href="/terms">Terms</a> &amp; <a href="/privacy">Privacy</a></label>
+        </div>
+        <div class="checkbox-row">
+          <input type="checkbox" id="optin-promo" name="optin_promo">
+          <label for="optin-promo" style="font-weight:400;margin:0;">I agree to receive promotional text messages (special offers, activity ideas, seasonal information) from American Child Preschool and Child Care at the number provided. Message frequency: up to 4 messages per month. Message and data rates may apply. Text HELP for assistance, reply STOP to opt out. <a href="/terms">Terms</a> &amp; <a href="/privacy">Privacy</a></label>
+        </div>
+
+        <button class="cta" type="submit" style="border:none;cursor:pointer;width:100%;margin-top:8px;">Request info</button>
+      </form>
+      <div class="optin" id="thank-you" style="display:none;">
+        <p style="margin:0;"><strong>Thanks — we've got your request.</strong><br>We'll reach out within 24 hours by phone or text.</p>
+      </div>
+      <script>
+        (function () {
+          var GHL_WEBHOOK_URL = "";
+          var form = document.getElementById('optin-form');
+          var thankYou = document.getElementById('thank-you');
+          form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var payload = {
+              name: form.name.value,
+              phone: form.phone.value,
+              email: form.email.value,
+              optin_care: form.optin_care.checked,
+              optin_promo: form.optin_promo.checked,
+              timestamp: new Date().toISOString()
+            };
+            var finish = function () {
+              form.style.display = 'none';
+              thankYou.style.display = 'block';
+            };
+            if (GHL_WEBHOOK_URL) {
+              fetch(GHL_WEBHOOK_URL, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              }).then(finish).catch(finish);
+            } else {
+              console.warn('No CRM webhook configured for this site yet — submission was not sent anywhere.');
+              finish();
+            }
+          });
+        })();
+      </script>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <a href="/sms">SMS Program</a>
+    <a href="/terms">Terms of Service</a>
+    <a href="/privacy">Privacy Policy</a>
+    <p>&copy; 2026 American Child Preschool and Child Care. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
