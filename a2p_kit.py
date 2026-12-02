@@ -8,7 +8,8 @@ Usage:
 1. Checks clients/<slug>/dist/ word for word against the locked opt-in form
    wording below, and exits non-zero on any mismatch.
 2. Prints the A2P registration kit (Use Case, Sample Messages, How Contacts
-   Opt In, Opt-In Message) for that client from the locked text below.
+   Opt In, Opt-In Message, Toll-Free Message Content) for that client from
+   the locked text below.
 
 Only these variables are ever substituted:
     {BUSINESS_NAME}        config business_name
@@ -185,6 +186,11 @@ Business email: {cfg['email']}
 
 --- Step 5: Opt-In Message (do NOT replace the brackets) ---
 {fill(OPT_IN_MESSAGE, v)}
+
+--- Toll-Free Message Content ---
+1. {fill(SAMPLE_1, v)}
+
+2. {fill(SAMPLE_2, v)}
 """)
     if not cfg.get("ghl_webhook_url"):
         print("⚠ ghl_webhook_url is empty: the form sends nothing and no confirmation SMS goes out, so Step 4 is not yet true.")
