@@ -30,6 +30,7 @@ terms of service, and privacy policy) with A2P 10DLC-compliant SMS opt-in langua
 | Field | Example |
 | --- | --- |
 | `business_name` | `"Mehr Daycare"` |
+| `legal_name` (optional) | `"Childcare Solutions, LLC"` — if it differs from `business_name`, consent text and legal pages render "<legal_name> dba <business_name>" |
 | `tagline` | `"Trusted daycare and childcare in North Vancouver"` |
 | `city` | `"North Vancouver, BC"` |
 | `phone_display` | `"+1 (604) 355-6790"` |

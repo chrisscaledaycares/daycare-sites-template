@@ -39,6 +39,19 @@ def format_date(iso_str):
     return date(y, m, d).strftime("%B %-d, %Y") if hasattr(date(y, m, d), "strftime") else iso_str
 
 
+def legal_entity(cfg):
+    """Name used in consent text and legal pages.
+
+    If the client's legal name differs from its brand (DBA), render
+    "<legal_name> dba <business_name>"; otherwise just the brand name.
+    """
+    legal = (cfg.get("legal_name") or "").strip()
+    brand = cfg["business_name"]
+    if legal and legal.lower() != brand.lower():
+        return f"{legal} dba {brand}"
+    return brand
+
+
 def build_client(name):
     client_dir = CLIENTS / name
     config_path = client_dir / "config.json"
@@ -50,6 +63,7 @@ def build_client(name):
 
     replacements = {
         "{{BUSINESS_NAME}}": cfg["business_name"],
+        "{{LEGAL_ENTITY}}": legal_entity(cfg),
         "{{TAGLINE}}": cfg["tagline"],
         "{{CITY}}": cfg["city"],
         "{{PHONE_DISPLAY}}": cfg["phone_display"],
