@@ -1,0 +1,35 @@
+{
+  "business_name": "PLCC Montessori Bilingual Institute",
+  "legal_name": "PLCC Montessori Bilingual Institute",
+  "tagline": "Bilingual Montessori childcare and school readiness in La Joya, TX",
+  "city": "La Joya, TX",
+  "phone_display": "+1 (956) 585-5993",
+  "phone_href": "+19565855993",
+  "email": "welcome@plcc-montessori.daycarebrand.com",
+  "address": "820b E. Expressway 83, La Joya, TX 78560",
+  "domain": "plcc-montessori.daycarebrand.com",
+  "accent_color": "#2f7a6e",
+  "accent_color_dark": "#1f5a52",
+  "effective_date": "December 3, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the State of Texas",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Bilingual Montessori Curriculum",
+      "desc": "Frog Street curriculum delivered by CDA-certified staff in a bilingual environment."
+    },
+    {
+      "name": "Infant to School-Age Care",
+      "desc": "Serving children from 2 months to 12 years old."
+    },
+    {
+      "name": "School Readiness Programs",
+      "desc": "Structured learning that prepares children for kindergarten and beyond."
+    },
+    {
+      "name": "Year-Round Care & Varied Meal Plans",
+      "desc": "Specialized care and nutritious meal options, open year-round with minimal closures."
+    }
+  ]
+}
