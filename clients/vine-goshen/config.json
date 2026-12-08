@@ -1,0 +1,35 @@
+{
+  "business_name": "The Vine Goshen",
+  "legal_name": "The Vine Goshen",
+  "tagline": "Caring, faith-rooted daycare and child care in Goshen, IN",
+  "city": "Goshen, IN",
+  "phone_display": "+1 (574) 407-3736",
+  "phone_href": "+15744073736",
+  "email": "welcome@vine-goshen.daycarebrand.com",
+  "address": "2616 Peddlers Village Rd, Goshen, IN 46526",
+  "domain": "vine-goshen.daycarebrand.com",
+  "accent_color": "#2f7a5c",
+  "accent_color_dark": "#1f5e44",
+  "effective_date": "December 8, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the State of Indiana, USA",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Caring, Attentive Staff",
+      "desc": "A warm, experienced team that cares for every child and educates in a healthy, nurturing way."
+    },
+    {
+      "name": "Brand-New Facility",
+      "desc": "A newly built space designed and equipped for a safe, modern child care experience."
+    },
+    {
+      "name": "Brand-New Playground",
+      "desc": "An all-new outdoor playground for active, imaginative play every day."
+    },
+    {
+      "name": "Indoor Playground Coming Soon",
+      "desc": "An indoor playground facility is currently underway, for year-round active play."
+    }
+  ]
+}

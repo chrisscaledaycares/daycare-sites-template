@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Vine Goshen — Caring, faith-rooted daycare and child care in Goshen, IN</title>
+<meta name="description" content="Caring, faith-rooted daycare and child care in Goshen, IN in Goshen, IN. Call +1 (574) 407-3736 to learn more.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">The Vine Goshen</a>
+    <nav class="site">
+      <a href="/#services">Services</a>
+      <a href="/#contact">Contact</a>
+      <a class="cta" href="tel:+15744073736">Call +1 (574) 407-3736</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Caring, faith-rooted daycare and child care in Goshen, IN</h1>
+    <p class="lead">The Vine Goshen provides structured, caring childcare for families in Goshen, IN.</p>
+    <p class="meta">📍 2616 Peddlers Village Rd, Goshen, IN 46526 &nbsp;·&nbsp; 📞 <a href="tel:+15744073736">+1 (574) 407-3736</a> &nbsp;·&nbsp; ✉️ <a href="mailto:welcome@vine-goshen.daycarebrand.com">welcome@vine-goshen.daycarebrand.com</a></p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <h2>What we offer</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Caring, Attentive Staff</h3>
+        <p>A warm, experienced team that cares for every child and educates in a healthy, nurturing way.</p>
+      </div>
+      <div class="card">
+        <h3>Brand-New Facility</h3>
+        <p>A newly built space designed and equipped for a safe, modern child care experience.</p>
+      </div>
+      <div class="card">
+        <h3>Brand-New Playground</h3>
+        <p>An all-new outdoor playground for active, imaginative play every day.</p>
+      </div>
+      <div class="card">
+        <h3>Indoor Playground Coming Soon</h3>
+        <p>An indoor playground facility is currently underway, for year-round active play.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <div class="contact-grid">
+      <div>
+        <p>Have a question or want to schedule a visit? Reach out any time — we typically respond within 24 hours.</p>
+        <p><strong>Phone:</strong> <a href="tel:+15744073736">+1 (574) 407-3736</a><br>
+           <strong>Email:</strong> <a href="mailto:welcome@vine-goshen.daycarebrand.com">welcome@vine-goshen.daycarebrand.com</a><br>
+           <strong>Address:</strong> 2616 Peddlers Village Rd, Goshen, IN 46526</p>
+      </div>
+      <form class="optin" id="optin-form">
+        <h3 style="margin-top:0;">Request Information</h3>
+        <p>Reach out to The Vine Goshen to learn more about our childcare services and the day-to-day approach we use for children in Goshen.</p>
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" required>
+        <label for="phone">Mobile Phone Number (Optional)</label>
+        <input type="tel" id="phone" name="phone">
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="optin-care" name="optin_care">
+          <label for="optin-care" style="font-weight:400;margin:0;">I consent to receive <strong>non-marketing messages about general inquiry follow-ups, information requests, service-related updates</strong> from <strong>The Vine Goshen</strong>. Message frequency varies, up to 4 messages per month. Message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.</label>
+        </div>
+        <div class="checkbox-row">
+          <input type="checkbox" id="optin-promo" name="optin_promo">
+          <label for="optin-promo" style="font-weight:400;margin:0;">I consent to receive <strong>promotional notifications about daycare updates, early learning activity ideas, seasonal childcare information</strong> from <strong>The Vine Goshen</strong> at the phone number provided. Message frequency varies, up to 4 messages per month. Message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.</label>
+        </div>
+        <p style="font-size:0.85em;margin:8px 0;"><a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms of Service</a></p>
+
+        <button class="cta" type="submit" style="border:none;cursor:pointer;width:100%;margin-top:8px;">Submit</button>
+      </form>
+      <div class="optin" id="thank-you" style="display:none;">
+        <p style="margin:0;"><strong>Thanks — we've got your request.</strong><br>We'll reach out within 24 hours by phone or text.</p>
+      </div>
+      <script>
+        (function () {
+          var GHL_WEBHOOK_URL = "";
+          var form = document.getElementById('optin-form');
+          var thankYou = document.getElementById('thank-you');
+          form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var payload = {
+              name: form.name.value,
+              phone: form.phone.value,
+              email: form.email.value,
+              optin_care: form.optin_care.checked,
+              optin_promo: form.optin_promo.checked,
+              timestamp: new Date().toISOString()
+            };
+            var finish = function () {
+              form.style.display = 'none';
+              thankYou.style.display = 'block';
+            };
+            if (GHL_WEBHOOK_URL) {
+              fetch(GHL_WEBHOOK_URL, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              }).then(finish).catch(finish);
+            } else {
+              console.warn('No CRM webhook configured for this site yet — submission was not sent anywhere.');
+              finish();
+            }
+          });
+        })();
+      </script>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <a href="/sms">SMS Program</a>
+    <a href="/terms">Terms of Service</a>
+    <a href="/privacy">Privacy Policy</a>
+    <p>&copy; 2026 The Vine Goshen. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
