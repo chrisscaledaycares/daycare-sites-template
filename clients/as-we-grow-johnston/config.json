@@ -1,0 +1,35 @@
+{
+  "business_name": "As We Grow Childcare & Preschool",
+  "legal_name": "As We Grow LLC",
+  "tagline": "Licensed childcare and preschool in Johnston, IA, with daily owner involvement and a curriculum built around each child's social, emotional, physical and cognitive growth.",
+  "city": "Johnston, IA",
+  "phone_display": "(515) 414-6458",
+  "phone_href": "+15154146458",
+  "email": "welcome@as-we-grow-johnston.daycarebrand.com",
+  "address": "10015 NW 61st Ave, Johnston, IA 50131",
+  "domain": "as-we-grow-johnston.daycarebrand.com",
+  "accent_color": "#e07a3f",
+  "accent_color_dark": "#a85a2e",
+  "effective_date": "December 11, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the State of Iowa",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Infant Care",
+      "desc": "Nurturing, attentive care for our youngest learners in a clean, home-like setting."
+    },
+    {
+      "name": "Toddler Program",
+      "desc": "Play-based activities that build early language, motor and social skills."
+    },
+    {
+      "name": "Preschool & Pre-K",
+      "desc": "A weekly lesson-plan curriculum in bright, colorful classrooms that prepares children for kindergarten."
+    },
+    {
+      "name": "Before & After School Care",
+      "desc": "Reliable before- and after-school care and summer camp for school-age children."
+    }
+  ]
+}
