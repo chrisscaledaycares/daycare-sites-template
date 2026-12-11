@@ -1,0 +1,31 @@
+{
+  "business_name": "Calvary Chapel Academy",
+  "legal_name": "Maranatha Ministries of Hemet",
+  "tagline": "Preschool and daycare care for Hemet families",
+  "city": "Hemet, CA",
+  "phone_display": "+1 (951) 927-4395",
+  "phone_href": "+19519274395",
+  "email": "welcome@calvary-chapel-hemet.daycarebrand.com",
+  "address": "26121 Hemet St., Hemet, CA 92544",
+  "domain": "calvary-chapel-hemet.daycarebrand.com",
+  "accent_color": "#2f7a5c",
+  "accent_color_dark": "#1f5e44",
+  "effective_date": "December 11, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the State of California",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Preschool Program",
+      "desc": "Nurturing, age-appropriate early learning and care for preschool-age children in Hemet."
+    },
+    {
+      "name": "Daycare / Childcare",
+      "desc": "Full- and part-day childcare for working families, with attentive, consistent care throughout the day."
+    },
+    {
+      "name": "Tours & Enrollment",
+      "desc": "Schedule a tour with our director to see the classrooms and learn about enrollment for your child."
+    }
+  ]
+}
