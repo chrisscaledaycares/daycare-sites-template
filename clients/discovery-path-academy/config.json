@@ -1,0 +1,30 @@
+{
+  "business_name": "Discovery Path Academy",
+  "tagline": "Newly renovated childcare serving Williamstown families for over 20 years",
+  "city": "Williamstown, NJ",
+  "phone_display": "+1 (856) 318-1266",
+  "phone_href": "+18563181266",
+  "email": "welcome@discovery-path-academy.daycarebrand.com",
+  "address": "2353 S Black Horse Pike, Williamstown, NJ 08094",
+  "domain": "discovery-path-academy.daycarebrand.com",
+  "accent_color": "#2f7a5c",
+  "accent_color_dark": "#1f5e44",
+  "effective_date": "December 11, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the State of New Jersey, USA",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Infant & Toddler Care",
+      "desc": "Nurturing daily care for infants and toddlers in a safe, supervised setting."
+    },
+    {
+      "name": "Preschool & Early Learning",
+      "desc": "Play-based early learning activities that build foundational skills before kindergarten."
+    },
+    {
+      "name": "Before & After School Care",
+      "desc": "Supervised care and activities for school-age children outside school hours."
+    }
+  ]
+}
