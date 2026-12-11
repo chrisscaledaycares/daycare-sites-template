@@ -1,0 +1,34 @@
+{
+  "business_name": "Tanglewood Academy",
+  "tagline": "Individualized learning and trusted child care in Houston, TX",
+  "city": "Houston, TX",
+  "phone_display": "+1 (281) 974-8014",
+  "phone_href": "+12819748014",
+  "email": "welcome@tanglewood-academy.daycarebrand.com",
+  "address": "1900 Bering Drive, Houston, TX 77057",
+  "domain": "tanglewood-academy.daycarebrand.com",
+  "accent_color": "#2f7a5c",
+  "accent_color_dark": "#1f5e44",
+  "effective_date": "December 11, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the State of Texas",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Individualized Learning Programs",
+      "desc": "Personalized instruction and academic tracking tailored to each child's progress."
+    },
+    {
+      "name": "Low Student-to-Teacher Ratios",
+      "desc": "Smaller class sizes so every child gets focused, individualized attention from qualified teachers."
+    },
+    {
+      "name": "Qualified, Credentialed Staff",
+      "desc": "A qualifications-focused teaching team dedicated to measurable academic results."
+    },
+    {
+      "name": "Full-Day Childcare",
+      "desc": "Daily supervision and care in a safe, nurturing environment for young children."
+    }
+  ]
+}
