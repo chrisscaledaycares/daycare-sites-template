@@ -1,0 +1,35 @@
+{
+  "business_name": "Back 2 Basics",
+  "legal_name": "B2B Academy Inc.",
+  "tagline": "Locally owned daycare and childcare in Medway, caring for families for over 20 years",
+  "city": "Medway, MA",
+  "phone_display": "+1 (802) 999-7827",
+  "phone_href": "+18029997827",
+  "email": "welcome@back2basics-medway.daycarebrand.com",
+  "address": "114D Main St, Medway, MA 02053",
+  "domain": "back2basics-medway.daycarebrand.com",
+  "accent_color": "#2f7a5c",
+  "accent_color_dark": "#1f5e44",
+  "effective_date": "December 11, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the Commonwealth of Massachusetts",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Infant Care",
+      "desc": "Nurturing care for infants, with daily opportunities to explore colors, textures and new sensations."
+    },
+    {
+      "name": "Toddler Care",
+      "desc": "Building confidence through movement, pretend play and guided exploration."
+    },
+    {
+      "name": "Preschool Program",
+      "desc": "Hands-on learning with letters, turn-taking and early academic skills."
+    },
+    {
+      "name": "Indoor Play & Enrichment",
+      "desc": "A large all-weather indoor play structure for climbing, balancing, coordination and sensory play."
+    }
+  ]
+}
