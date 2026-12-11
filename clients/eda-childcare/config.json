@@ -1,0 +1,30 @@
+{
+  "business_name": "EDA Child Care",
+  "tagline": "Built by Educators",
+  "city": "Vancouver, WA",
+  "phone_display": "(360) 836-0316",
+  "phone_href": "+13608360316",
+  "email": "welcome@eda-childcare.daycarebrand.com",
+  "address": "2100 SE 164th Ave, Suite D-111, Vancouver, WA 98683",
+  "domain": "eda-childcare.daycarebrand.com",
+  "accent_color": "#2f7a5c",
+  "accent_color_dark": "#1f5e44",
+  "effective_date": "December 11, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the State of Washington, USA",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Settling In & Exploring (Ages 2.5-3)",
+      "desc": "Warm welcomes, gentle separation routines, sensory play, songs, and simple art."
+    },
+    {
+      "name": "Playing with Purpose (Ages 3-4)",
+      "desc": "Small-group early literacy and math, art, music, dramatic play, and friendship skills."
+    },
+    {
+      "name": "Kindergarten Readiness (Ages 4-6)",
+      "desc": "Teacher-led learning blocks, letter sounds, name writing, early math, and school routines."
+    }
+  ]
+}
