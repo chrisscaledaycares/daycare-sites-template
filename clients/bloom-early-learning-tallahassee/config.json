@@ -1,0 +1,34 @@
+{
+  "business_name": "Bloom Early Learning Center",
+  "tagline": "Play-based early learning and childcare in Tallahassee, FL",
+  "city": "Tallahassee, FL",
+  "phone_display": "+1 (850) 296-5923",
+  "phone_href": "+18502965923",
+  "email": "welcome@bloom-early-learning-tallahassee.daycarebrand.com",
+  "address": "5054 Crawfordville Rd., Tallahassee, FL 32305",
+  "domain": "bloom-early-learning-tallahassee.daycarebrand.com",
+  "accent_color": "#2f7a5c",
+  "accent_color_dark": "#1f5e44",
+  "effective_date": "December 11, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the State of Florida, USA",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Low Student-to-Teacher Ratios",
+      "desc": "Smaller group sizes mean more individualized attention for every child."
+    },
+    {
+      "name": "Play-Based Learning",
+      "desc": "A hands-on, play-based curriculum that builds skills through everyday exploration."
+    },
+    {
+      "name": "All Meals Provided",
+      "desc": "Breakfast, lunch, and snack included every day — one less thing for busy parents to pack."
+    },
+    {
+      "name": "Parent Communication & Transparency",
+      "desc": "Regular updates and open communication so you always know how your child's day went."
+    }
+  ]
+}

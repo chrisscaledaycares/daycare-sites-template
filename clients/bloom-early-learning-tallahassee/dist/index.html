@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bloom Early Learning Center — Play-based early learning and childcare in Tallahassee, FL</title>
+<meta name="description" content="Play-based early learning and childcare in Tallahassee, FL in Tallahassee, FL. Call +1 (850) 296-5923 to learn more.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">Bloom Early Learning Center</a>
+    <nav class="site">
+      <a href="/#services">Services</a>
+      <a href="/#contact">Contact</a>
+      <a class="cta" href="tel:+18502965923">Call +1 (850) 296-5923</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Play-based early learning and childcare in Tallahassee, FL</h1>
+    <p class="lead">Bloom Early Learning Center provides structured, caring childcare for families in Tallahassee, FL.</p>
+    <p class="meta">📍 5054 Crawfordville Rd., Tallahassee, FL 32305 &nbsp;·&nbsp; 📞 <a href="tel:+18502965923">+1 (850) 296-5923</a> &nbsp;·&nbsp; ✉️ <a href="mailto:welcome@bloom-early-learning-tallahassee.daycarebrand.com">welcome@bloom-early-learning-tallahassee.daycarebrand.com</a></p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <h2>What we offer</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Low Student-to-Teacher Ratios</h3>
+        <p>Smaller group sizes mean more individualized attention for every child.</p>
+      </div>
+      <div class="card">
+        <h3>Play-Based Learning</h3>
+        <p>A hands-on, play-based curriculum that builds skills through everyday exploration.</p>
+      </div>
+      <div class="card">
+        <h3>All Meals Provided</h3>
+        <p>Breakfast, lunch, and snack included every day — one less thing for busy parents to pack.</p>
+      </div>
+      <div class="card">
+        <h3>Parent Communication & Transparency</h3>
+        <p>Regular updates and open communication so you always know how your child's day went.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <div class="contact-grid">
+      <div>
+        <p>Have a question or want to schedule a visit? Reach out any time — we typically respond within 24 hours.</p>
+        <p><strong>Phone:</strong> <a href="tel:+18502965923">+1 (850) 296-5923</a><br>
+           <strong>Email:</strong> <a href="mailto:welcome@bloom-early-learning-tallahassee.daycarebrand.com">welcome@bloom-early-learning-tallahassee.daycarebrand.com</a><br>
+           <strong>Address:</strong> 5054 Crawfordville Rd., Tallahassee, FL 32305</p>
+      </div>
+      <form class="optin" id="optin-form">
+        <h3 style="margin-top:0;">Request Information</h3>
+        <p>Reach out to Bloom Early Learning Center to learn more about our childcare services and the day-to-day approach we use for children in Tallahassee.</p>
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" required>
+        <label for="phone">Mobile Phone Number (Optional)</label>
+        <input type="tel" id="phone" name="phone">
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="optin-care" name="optin_care">
+          <label for="optin-care" style="font-weight:400;margin:0;">I consent to receive <strong>non-marketing messages about general inquiry follow-ups, information requests, service-related updates</strong> from <strong>Bloom Early Learning Center</strong>. Message frequency varies, up to 4 messages per month. Message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.</label>
+        </div>
+        <div class="checkbox-row">
+          <input type="checkbox" id="optin-promo" name="optin_promo">
+          <label for="optin-promo" style="font-weight:400;margin:0;">I consent to receive <strong>promotional notifications about daycare updates, early learning activity ideas, seasonal childcare information</strong> from <strong>Bloom Early Learning Center</strong> at the phone number provided. Message frequency varies, up to 4 messages per month. Message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.</label>
+        </div>
+        <p style="font-size:0.85em;margin:8px 0;"><a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms of Service</a></p>
+
+        <button class="cta" type="submit" style="border:none;cursor:pointer;width:100%;margin-top:8px;">Submit</button>
+      </form>
+      <div class="optin" id="thank-you" style="display:none;">
+        <p style="margin:0;"><strong>Thanks — we've got your request.</strong><br>We'll reach out within 24 hours by phone or text.</p>
+      </div>
+      <script>
+        (function () {
+          var GHL_WEBHOOK_URL = "";
+          var form = document.getElementById('optin-form');
+          var thankYou = document.getElementById('thank-you');
+          form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var payload = {
+              name: form.name.value,
+              phone: form.phone.value,
+              email: form.email.value,
+              optin_care: form.optin_care.checked,
+              optin_promo: form.optin_promo.checked,
+              timestamp: new Date().toISOString()
+            };
+            var finish = function () {
+              form.style.display = 'none';
+              thankYou.style.display = 'block';
+            };
+            if (GHL_WEBHOOK_URL) {
+              fetch(GHL_WEBHOOK_URL, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              }).then(finish).catch(finish);
+            } else {
+              console.warn('No CRM webhook configured for this site yet — submission was not sent anywhere.');
+              finish();
+            }
+          });
+        })();
+      </script>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <a href="/sms">SMS Program</a>
+    <a href="/terms">Terms of Service</a>
+    <a href="/privacy">Privacy Policy</a>
+    <p>&copy; 2026 Bloom Early Learning Center. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
