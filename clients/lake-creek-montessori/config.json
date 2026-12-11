@@ -1,0 +1,34 @@
+{
+  "business_name": "LakeCreek Montessori International School",
+  "tagline": "Chinese Immersion. Montessori Education. Lifelong Learning.",
+  "city": "Austin, TX",
+  "phone_display": "+1 (512) 770-6270",
+  "phone_href": "+15127706270",
+  "email": "welcome@lake-creek-montessori.daycarebrand.com",
+  "address": "10127 Lake Creek Pkwy, Austin, TX 78729",
+  "domain": "lake-creek-montessori.daycarebrand.com",
+  "accent_color": "#2f7a5c",
+  "accent_color_dark": "#1f5e44",
+  "effective_date": "December 11, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the State of Texas, USA",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Toddler Program",
+      "desc": "Montessori-guided care and early Mandarin exposure for children 18-36 months."
+    },
+    {
+      "name": "Children's House",
+      "desc": "Full Chinese immersion in a Montessori classroom for children ages 3-6."
+    },
+    {
+      "name": "Elementary Program",
+      "desc": "Continued Montessori academics and Chinese immersion for children ages 6-12."
+    },
+    {
+      "name": "Enrichment Club & Summer Camp",
+      "desc": "After-school enrichment and summer camp blending Mandarin language with hands-on learning."
+    }
+  ]
+}
