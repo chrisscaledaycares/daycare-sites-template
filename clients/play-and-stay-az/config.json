@@ -1,0 +1,31 @@
+{
+  "business_name": "Play and Stay AZ",
+  "legal_name": "Play and Stay AZ",
+  "tagline": "Affordable co-working and childcare, together in Scottsdale",
+  "city": "Scottsdale, AZ",
+  "phone_display": "+1 (480) 278-7769",
+  "phone_href": "+14802787769",
+  "email": "welcome@play-and-stay-az.daycarebrand.com",
+  "address": "9159 E Talking Stick Wy Ste G-2, Scottsdale, AZ 85250",
+  "domain": "play-and-stay-az.daycarebrand.com",
+  "accent_color": "#2f7a5c",
+  "accent_color_dark": "#1f5e44",
+  "effective_date": "December 19, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the State of Arizona",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Co-Working + Childcare, Together",
+      "desc": "A unique co-working space tied to on-site childcare, so parents never have to be away from their kids while they work."
+    },
+    {
+      "name": "More Affordable Than Traditional Preschool",
+      "desc": "Quality daily care and early learning at a lower cost than a typical preschool program."
+    },
+    {
+      "name": "Built for Working Families",
+      "desc": "A day-to-day approach designed for working parents across Scottsdale, Peoria, Chandler, and Gilbert."
+    }
+  ]
+}
