@@ -1,0 +1,34 @@
+{
+  "business_name": "The Goddard School of Rochester Hills",
+  "tagline": "Where They Start Matters",
+  "city": "Rochester Hills, MI",
+  "phone_display": "+1 (248) 710-2100",
+  "phone_href": "+12487102100",
+  "email": "welcome@goddard-rochester-hills.daycarebrand.com",
+  "address": "820 E. Auburn Road, Rochester Hills, Michigan 48307",
+  "domain": "goddard-rochester-hills.daycarebrand.com",
+  "accent_color": "#1a3e6f",
+  "accent_color_dark": "#102a4c",
+  "effective_date": "December 19, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the State of Michigan, USA",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Infant Care",
+      "desc": "Nurturing, individualized care for infants from 6 weeks to 12 months in a safe, loving environment."
+    },
+    {
+      "name": "Toddler & Twos",
+      "desc": "Hands-on exploration and early language development for toddlers through age three."
+    },
+    {
+      "name": "Preschool & Pre-K",
+      "desc": "The Wonder of Learning curriculum builds school readiness for children ages three to five."
+    },
+    {
+      "name": "Enrichment Programs",
+      "desc": "Music, yoga, and secondary-language enrichment woven throughout every day."
+    }
+  ]
+}
