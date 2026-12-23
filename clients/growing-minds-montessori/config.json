@@ -1,0 +1,30 @@
+{
+  "business_name": "Growing Minds Montessori",
+  "tagline": "Montessori-based infant, toddler, Pre-K & Kindergarten care in Orlando (DRAFT)",
+  "city": "Orlando, FL",
+  "phone_display": "(407) 664-1581",
+  "phone_href": "+14076641581",
+  "email": "welcome@growing-minds-montessori.daycarebrand.com",
+  "address": "11900 Ravallo Resort Dr, Orlando, FL 32836, USA",
+  "domain": "growing-minds-montessori.daycarebrand.com",
+  "accent_color": "#2f7a5c",
+  "accent_color_dark": "#1f5e44",
+  "effective_date": "December 24, 2026",
+  "sms_frequency": "up to 4 messages per month",
+  "governing_law": "the jurisdiction in which Growing Minds Montessori operates",
+  "ghl_webhook_url": "",
+  "services": [
+    {
+      "name": "Infant & Toddler Care",
+      "desc": "Low student-to-teacher ratio Montessori care for infants and toddlers."
+    },
+    {
+      "name": "Pre-K & Kindergarten",
+      "desc": "Montessori-based Pre-K and Kindergarten programs preparing children for school."
+    },
+    {
+      "name": "26+ Years in Business",
+      "desc": "One of the few local providers offering Montessori across infant through Kindergarten."
+    }
+  ]
+}
